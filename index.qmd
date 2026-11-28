@@ -2,7 +2,7 @@
 title: "About RAAH Consulting"
 ---
 
-![](../images/Logo.png)
+![](Logo.png)
 
 *RAAH Consulting* is a consulting firm dedicated to help businesses, organizations and individuals to grow _> BETTER > FASTER > BIGGER_ . RAAH Consulting is the brainchild of Arun Kumar Sharma, a veteran expert in  marketing, finance and analytics. 
 
