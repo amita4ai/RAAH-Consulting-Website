@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "RAAH Consulting | Helping Businesses grow > BETTER > FASTER > BIGGER"
+  title: "RAAH Consulting"
   navbar:
     background: primary
     search: true
