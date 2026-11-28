@@ -6,36 +6,34 @@ format: html
 
 ## The Context
 
-In my local area, I visit two physiotherapists very often - one in the same lane and another 2 km away from my house. The therapist near to my home is a decent physiotherapist (Dr. Sandeep - name changed) and he uses social media channels like YouTube, Facebook, Instagram while the physiotherapist (Dr. Deepa- name changed) away from my home has quite bigger setup and a team of 4 professionals handling day to day sessions of the patients. 
+In my local area, I visit two physiotherapists very often - one in the same lane and another 2 km away from my house. The therapist near to my home is a decent physiotherapist (Dr. Sandeep - name changed) and he uses social media channels like YouTube, Facebook, Instagram while the physiotherapist (Dr. Deepa- name changed) away from my home has quite bigger setup and a team of 4 professionals handling day to day sessions of the patients.
 
-Both have different business models - Dr. Sandeep runs his practice as solopreneur and Dr. Deepa has a team and bigger infrastructure to serve the patients. The cost of operations of Dr. Deepa is almost 4x then that of Dr. Sandeep. She also has dietician and sports physiotherapist specialisations. 
+Both have different business models - Dr. Sandeep runs his practice as solopreneur and Dr. Deepa has a team and bigger infrastructure to serve the patients. The cost of operations of Dr. Deepa is almost 4x then that of Dr. Sandeep. She also has dietician and sports physiotherapist specialisations.
 
 I frequently choose Dr. Deepa as she maintains a bigger setup and I have been using her team's therapy services multiple times in the past for seniors at my place. This time, I went to Dr. Deepa after a very long time for my son's diet consultation and she shared concerns over recent local developments in clinical practice:
 
-:::{.callout-important}
-
+::: callout-important
 - Mostly leads are coming from referral network
 - Facing problem of discounts
 - Mushrooming of low credential experts offering same services at cheaper cost
 - The cost of operations is almost 50%+
 - The revenue is not growing as per life standard demands
 - There is no online system of lead generation
-- Most of the customers are coming for pain management, care and cure; not for larger segments - preventive, grooming and event based needs. 
+- Most of the customers are coming for pain management, care and cure; not for larger segments - preventive, grooming and event based needs.
 - No presence on Google My Business, Facebook, Instagram, YouTube, X and other lead generating platforms
-- There were many experts in local areas who were having noteworthy presence in selected social media, especially Facebook and Instagram 
+- There were many experts in local areas who were having noteworthy presence in selected social media, especially Facebook and Instagram
 - Her own patient registration records are managed manually and never used to run lead generation campaigns
 - There was no B2B tie-up to acquire corporate clients in bulk
 - She also shared that she didn't feel morally correct to sell products along side practice
 - Occasionally, she worked on wellness challenges but not in more defined an assertive way
-- Clinical practice routine work was managed through diary, registration book and WhatsApp communciations, not using any tool or dashboard.  
-
+- Clinical practice routine work was managed through diary, registration book and WhatsApp communciations, not using any tool or dashboard.
 :::
 
 ![](deepa.jpg)
 
-When I interviewed Dr. Deepa, I found that she aspires to have nation wide exposure and personal brand authority along side growth in clinical walkins,  consultations and extended home services for therapies. Meanwhile I showed that she is not visible at all on first page of Google search for the term "Physiotherapist near me". 
+When I interviewed Dr. Deepa, I found that she aspires to have nation wide exposure and personal brand authority along side growth in clinical walkins, consultations and extended home services for therapies. Meanwhile I showed that she is not visible at all on first page of Google search for the term "Physiotherapist near me".
 
-I also explored that she has been practicing for a quite long time but her records of patient visits are not uploaded in the computing systems and more over, they were never for lead generation. 
+I also explored that she has been practicing for a quite long time but her records of patient visits are not uploaded in the computing systems and more over, they were never for lead generation.
 
 ## Background Research
 
@@ -97,8 +95,7 @@ We shared the 18 month roadmap divided into 90 days sections:
 
 - Take a second fee-card step and test a premium tier (priority slots, home visits). Keep the no-discount rule.
 
-- Push occupancy toward 90% with waitlists, next-visit booking and reminders. Make the hiring decision here, since your mandala gates a hire at 90%.
-Convert the online pilots into fixed-cohort programs (6-week fitness plus nutrition). 
+- Push occupancy toward 90% with waitlists, next-visit booking and reminders. Make the hiring decision here, since your mandala gates a hire at 90%. Convert the online pilots into fixed-cohort programs (6-week fitness plus nutrition).
 
 - Scale paid ads only on the best-performing creative.
 
@@ -114,7 +111,7 @@ Convert the online pilots into fixed-cohort programs (6-week fitness plus nutrit
 
 - Productize: tiered memberships (chronic pain, geriatric, preventive), annual plans, and a product line (kits, supports, e-book) to lift products above 10% of revenue.
 
-- Launch tailored programs for the highest-rated unattended segments from your brief: teens (via parents and schools), the approaching-60 group and working women aged 31-50. 
+- Launch tailored programs for the highest-rated unattended segments from your brief: teens (via parents and schools), the approaching-60 group and working women aged 31-50.
 
 - Test postnatal or menopause wellness and armed-forces wives.
 
@@ -144,8 +141,8 @@ Convert the online pilots into fixed-cohort programs (6-week fitness plus nutrit
 
 ## The Implementation Handover
 
-The 18 Month Roadmap will make Dr. Deepa independent of our expertise and our exit will be the value for her as she can carry on without needing RAAH Consulting. 
+The 18 Month Roadmap will make Dr. Deepa independent of our expertise and our exit will be the value for her as she can carry on without needing RAAH Consulting.
 
-Each month, we will interact for 6-9 hours to implement and develop the business model that will make her scale not only at the local level but also at national level. 
+Each month, we will interact for 6-9 hours to implement and develop the business model that will make her scale not only at the local level but also at national level.
 
-Each meeting sets with 14 daily assignments so that learnings are implemented immediately with maximum impact. 
+Each meeting sets with 14 daily assignments so that learnings are implemented immediately with maximum impact.

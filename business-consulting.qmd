@@ -2,3 +2,7 @@
 title: "Business Consulting"
 format: html
 ---
+
+## Case Study | A Local Physiotherapist with National Vision for Expansion
+
+Read the full case study on [Dr. Deepa's Clinic Growth Strategy](physio-case.qmd).
