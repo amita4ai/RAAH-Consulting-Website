@@ -1,5 +1,6 @@
 project:
   type: website
+  output-dir: docs
 
 website:
   title: "RAAH Consulting | Helping Businesses grow > BETTER > FASTER > BIGGER"
