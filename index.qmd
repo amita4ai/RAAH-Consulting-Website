@@ -4,13 +4,15 @@ title: "About RAAH Consulting"
 
 ::: {.feature-box}
 ::: {.feature-icon}
-![](images/Logo.png)
+![](images/logo.png)
 :::
 
 ::: {.feature-text}
-### RAAH Consulting
+## RAAH Consulting
 
-Helping Businesses Grow **> BETTER > FASTER > BIGGER**
+Helping Businesses Grow 
+
+### > BETTER > FASTER > BIGGER
 
 :::
 :::
